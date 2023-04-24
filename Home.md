@@ -39,12 +39,12 @@
     <tr>
         <td>
             <a href="https://github.com/yeonju0110">
-                <img src="https://github.com/yeonju0110.png" width="120px" />
+                <img src="https://github.com/yeonju0110.png" width="70px" />
             </a>
         </td>
         <td>
             <a href="https://github.com/metamoong">
-                <img src="https://github.com/isu-nice.png" width="120px" />
+                <img src="https://github.com/isu-nice.png" width="70px" />
             </a>
         </td>
     </tr>
