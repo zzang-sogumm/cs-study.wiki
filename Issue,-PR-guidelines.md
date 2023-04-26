@@ -6,5 +6,6 @@
 <br />
 
 # 🛩️ PR guidelines
+- 제목: [카테고리] 책목차번호 목차제목
 - PR template에 맞춰 작성
 - 월, 수, 금에 진행
