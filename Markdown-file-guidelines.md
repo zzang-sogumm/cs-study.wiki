@@ -24,5 +24,7 @@
     │   ├── 프로세스와 스레드.md
     │   ├── 프로세스와 스레드.md
     │   └── 면접질문.md
+    ├── Network
+    ├── Algorithm
     └── README.md
 ```
