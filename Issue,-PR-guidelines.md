@@ -6,7 +6,6 @@
 <br />
 
 # 🛩️ PR guidelines
-- 제목: [WEEK00] 본인 이름
 - PR template에 맞춰 작성
 - 일주일에 한 번 진행
 
