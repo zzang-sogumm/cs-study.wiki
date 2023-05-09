@@ -14,6 +14,7 @@
 # 로컬 저장소에 원본(Upstream) 저장소 등록 (처음 1번만 수행하면 됨)
 git remote add [브랜치 명] [원격 저장소 주소]
 git remote add upstream https://github.com/zzang-sogumm/cs-study
+
 # ✨ pull 받기
 git pull upstream main
 ```
