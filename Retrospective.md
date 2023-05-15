@@ -66,8 +66,6 @@
 
 </details>
 
-<br />
-
 <details>
 <summary>📆 2주차</summary>
 
@@ -142,5 +140,3 @@
 - 
 
 </details>
-
-<br />
