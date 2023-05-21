@@ -37,7 +37,7 @@
 
 <br />
 
-## 🧑🏻‍💻 Member
+## 🧑🏻‍💻 Members
 
 <table>
 <tbody>
