@@ -9,6 +9,8 @@
 
 ## 🍪 Study Methods
 📑 교재: [면접을 위한 CS 전공지식 노트](http://www.yes24.com/Product/Goods/109317449)
+
+📹 깅의: [모든 개발자를 위한 HTTP 웹 기본 지식](https://www.inflearn.com/course/http-%EC%9B%B9-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC#curriculum)
 - weekly challenge: 각자 주제 3개 학습 + 발표 1번
 
 0. 스터디 주제 선정
