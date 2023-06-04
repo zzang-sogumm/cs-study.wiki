@@ -269,7 +269,7 @@ PROBLEM
 </details>
 
 <details>
-<summary>📆 5주차</summary>
+<summary>📆 6주차</summary>
 
 ### 💭 연주
 
