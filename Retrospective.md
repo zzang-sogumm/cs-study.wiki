@@ -331,7 +331,7 @@ PROBLEM
 </details>
 
 <details>
-<summary>📆 7주차</summary>
+<summary>📆 8주차</summary>
 
 ### 💭 이수
 
